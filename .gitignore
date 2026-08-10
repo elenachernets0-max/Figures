@@ -1,0 +1,34 @@
+# Visual Studio
+.vs/
+
+# Build directories
+Debug/
+Release/
+x64/
+x86/
+
+# Visual Studio user files
+*.user
+*.suo
+
+# Intermediate build files
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.idb
+*.ipdb
+*.iobj
+
+# Visual Studio database/cache
+*.VC.db
+*.VC.VC.opendb
+
+# Compiled binaries
+*.exe
+*.dll
+*.lib
+*.exp
+
+# Logs
+*.log
